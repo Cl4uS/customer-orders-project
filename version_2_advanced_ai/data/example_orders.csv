@@ -1,0 +1,20 @@
+customer,product,price,category,quantity
+Alice,Laptop Stand,65.00,Electronics,1
+Alice,Jacket,55.00,Clothing,1
+Alice,Desk Lamp,30.00,Home Essentials,1
+Bob,T-Shirt,25.00,Clothing,1
+Bob,Blender,45.00,Home Essentials,1
+Carlos,USB Cable,15.00,Electronics,1
+Carlos,Socks,10.00,Clothing,1
+Diana,Headphones,80.00,Electronics,1
+Diana,Jeans,40.00,Clothing,1
+Emma,Coffee Maker,50.00,Home Essentials,1
+Emma,Dress,45.00,Clothing,1
+Frank,USB Cable,15.00,Electronics,1
+Frank,T-Shirt,25.00,Clothing,1
+Frank,Pillow,20.00,Home Essentials,1
+Grace,Keyboard,70.00,Electronics,1
+Grace,T-Shirt,25.00,Clothing,1
+Grace,Desk Lamp,30.00,Home Essentials,1
+Henry,Mug,12.00,Home Essentials,1
+Henry,Socks,10.00,Clothing,1
