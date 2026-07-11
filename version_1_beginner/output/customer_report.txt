@@ -1,0 +1,74 @@
+======================================================================
+CUSTOMER ORDER ANALYZER REPORT
+======================================================================
+
+DATASET SUMMARY
+----------------------------------------------------------------------
+Number of customers: 8
+Number of orders: 19
+Number of categories: 3
+Number of unique products: 14
+Total revenue: $667.00
+
+CUSTOMER SUMMARY
+----------------------------------------------------------------------
+Alice      | $ 150.00 | High-value buyer
+Bob        | $  70.00 | Moderate buyer
+Carlos     | $  25.00 | Low-value buyer
+Diana      | $ 120.00 | High-value buyer
+Emma       | $  95.00 | Moderate buyer
+Frank      | $  60.00 | Moderate buyer
+Grace      | $ 125.00 | High-value buyer
+Henry      | $  22.00 | Low-value buyer
+
+REVENUE BY CATEGORY
+----------------------------------------------------------------------
+Clothing             | $ 235.00
+Electronics          | $ 245.00
+Home Essentials      | $ 187.00
+
+TOP THREE HIGHEST-SPENDING CUSTOMERS
+----------------------------------------------------------------------
+1. Alice      | $150.00
+2. Grace      | $125.00
+3. Diana      | $120.00
+
+CUSTOMERS BY CATEGORY
+----------------------------------------------------------------------
+Clothing: Alice, Bob, Carlos, Diana, Emma, Frank, Grace, Henry
+Electronics: Alice, Carlos, Diana, Frank, Grace
+Home Essentials: Alice, Bob, Emma, Frank, Grace, Henry
+
+PRODUCT PURCHASE FREQUENCY
+----------------------------------------------------------------------
+T-Shirt              | 3 purchase(s)
+Desk Lamp            | 2 purchase(s)
+USB Cable            | 2 purchase(s)
+Socks                | 2 purchase(s)
+Laptop Stand         | 1 purchase(s)
+Jacket               | 1 purchase(s)
+Blender              | 1 purchase(s)
+Headphones           | 1 purchase(s)
+Jeans                | 1 purchase(s)
+Coffee Maker         | 1 purchase(s)
+Dress                | 1 purchase(s)
+Pillow               | 1 purchase(s)
+Keyboard             | 1 purchase(s)
+Mug                  | 1 purchase(s)
+
+SET ANALYSIS
+----------------------------------------------------------------------
+Customers who purchased both Electronics and Clothing: Alice, Carlos, Diana, Frank, Grace
+Customers who purchased from multiple categories: Alice, Bob, Carlos, Diana, Emma, Frank, Grace, Henry
+
+KEY BUSINESS INSIGHTS
+----------------------------------------------------------------------
+Highest-revenue category: Electronics with $245.00
+Highest-spending customer: Alice with $150.00
+High-value customers: Alice, Diana, Grace
+Most frequently purchased product: T-Shirt with 3 purchases
+Number of customers who purchased from multiple categories: 8
+
+======================================================================
+END OF REPORT
+======================================================================
