@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
 # Virtual environments
 .venv/
 venv/

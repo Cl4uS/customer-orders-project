@@ -16,6 +16,16 @@ version_1_beginner/
 
 This version was written manually to practice core Python concepts.
 
+It is presented as a **step-by-step teaching notebook**:
+
+```text
+version_1_beginner/customer_orders.ipynb
+```
+
+The notebook explains every part in plain language, for someone who knows Python only up to
+`if` / `elif` / `else`. It is broken into 22 short sections, each pairing a text
+explanation with a runnable, commented code cell.
+
 It includes:
 
 - Lists
@@ -41,11 +51,10 @@ It calculates:
 - Cross-category purchasing behavior
 - Business insights
 
-Run it from the project root:
-
-```powershell
-python .\version_1_beginner\customer_orders.py
-```
+To run it, activate the Conda environment, open
+`version_1_beginner/customer_orders.ipynb` in Visual Studio Code, select the
+`customer-orders` kernel, and run the cells in order from top to bottom. See
+`version_1_beginner/README.md` for step-by-step instructions.
 
 ---
 
